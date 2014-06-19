@@ -1,9 +1,9 @@
+* Better error messages: turn off suggester (quick)
+* Updating to use the newer web interface (at least try with Michael's revised interface - quick)
 * Consolidate "branches" into gracelang/minigrace
 * Setup Build Server 
   1. Building
   2. Automated regression testing
-* Better error messages: turn off suggester (quick)
-* Updating to use the newer web interface (at least try with Michael's revised interface - quick)
 * Better error messages: give correct line numbers in correct modules (longer job)
 * GUI support (replace GTK?) --- students: 75% have macs, 25% windows
    1.  Get single line text entry box button to work in all browsers (Firefox)
