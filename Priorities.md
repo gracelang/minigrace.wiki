@@ -22,3 +22,4 @@
 * Get dialect combining static type checking and objectdraw to work
 * Introduce static typing into object draw
 * Andrew/Jameson's debugger
+* Document and rationalize standard prelude including methods in String, Number, etc
