@@ -1,4 +1,3 @@
-* Better error messages: turn off suggester (quick)
 * Updating to use the newer web interface (at least try with Michael's revised interface - quick)
 * Consolidate "branches" into gracelang/minigrace
 * Setup Build Server 
