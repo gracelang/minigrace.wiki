@@ -12,8 +12,6 @@
    4.  Get buttons so don't take up an entire box (entries are fine -- make like them)
    5.  Add better control for layout managers
    6.  Support displaying images 
-* File interaction on the web
- 1. file IO operations that look like traditional text files  (Femi)
 * Support "abstract"
   1. methods
   2. classes
