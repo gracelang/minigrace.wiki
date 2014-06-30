@@ -1,4 +1,4 @@
-* Updating to use the newer web interface (at least try with Michael's revised interface - quick)
+* Updating to use the newer web interface (Tim - in progress)
 * Consolidate "branches" into gracelang/minigrace
 * Setup Build Server 
   1. Building
