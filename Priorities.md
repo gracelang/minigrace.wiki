@@ -12,7 +12,8 @@
    5.  Add better control for layout managers
    6.  Support displaying images 
 * File interaction on the web
- 1. file IO operations that look like traditional text files  (Femi - done, pending approval)
+ 1. file IO operations that look like traditional text files  (Femi - done, pending approval of API)
+      in NewOOL SVN, femi_minigrace
 * Support "abstract"
   1. methods
   2. classes
