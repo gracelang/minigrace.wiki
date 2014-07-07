@@ -21,5 +21,6 @@
 * Someone should look at my Animation library to see if it can be simplified/improved
 * Get dialect combining static type checking and objectdraw to work
 * Introduce static typing into object draw
+* Introduce static typing into collections
 * Andrew/Jameson's debugger
 * Document and rationalize standard prelude including methods in String, Number, etc
