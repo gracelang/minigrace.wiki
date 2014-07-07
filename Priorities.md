@@ -1,4 +1,5 @@
 * Updating to use the newer web interface (Tim - in progress)
+* Command-line interface to .js compiler
 * Consolidate "branches" into gracelang/minigrace
 * Setup Build Server 
   1. Building
