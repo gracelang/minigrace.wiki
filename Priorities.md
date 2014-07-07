@@ -26,3 +26,5 @@
 * Andrew/Jameson's debugger
 * Document and rationalize standard prelude including methods in String, Number, etc
 * Generate JS source maps
+* GraceFmt
+* GraceDoc
