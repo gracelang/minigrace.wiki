@@ -7,3 +7,5 @@ Stuff to discuss at next Teleconf:
  - what do we call the builtin immutable varargs sequence able collection:  "seq" 
 
 * design of GUI system: components and layout
+
+* Built-in object creation operators: '::', '@'
