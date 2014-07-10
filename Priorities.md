@@ -12,6 +12,7 @@
    4.  Get buttons so don't take up an entire box (entries are fine -- make like them)
    5.  Add better control for layout managers
    6.  Support displaying images 
+* Sound support
 * File interaction on the web
  1. file IO operations that look like traditional text files  (Femi - done, pending approval of API)
       in NewOOL SVN, femi_minigrace
