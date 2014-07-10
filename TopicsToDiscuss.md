@@ -1,5 +1,9 @@
-* stuff to discuss at next teleconf
+Stuff to discuss at next Teleconf:
 
 * thank the testers
+ - hear what they have to say
 
-* Design of GUI system: components and layout
+* andrew's collections are list, dictionary & set
+ - what do we call the builtin immutable varargs sequence able collection:  "seq" 
+
+* design of GUI system: components and layout
