@@ -11,3 +11,5 @@ Stuff to discuss at next Teleconf:
 * design of GUI system: components and layout
 
 * Built-in object creation operators: '::', '@'
+
+* James has to leave by 11:30 or earlier
