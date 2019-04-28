@@ -1,6 +1,6 @@
 Welcome to the minigrace wiki!
 
 This wiki is for tracking progress of the minigrace project.
- * Bugs and issues etc go in the issue tracker
- * Priority lists etc go here
- * Language design issues should go to the "old" wiki...
+ * Priority lists, new project ideas, _etc._, go here
+ * Bugs and issues with _minigrace_ go in the [gracelang/minigrace](https://github.com/gracelang/minigrace/issues) issue tracker
+ * Language design issues should go to the issue tracker for the [gracelang/language](https://github.com/gracelang/language/issues) repository.
