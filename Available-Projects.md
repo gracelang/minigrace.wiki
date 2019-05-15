@@ -247,3 +247,20 @@ If you want to discuss one of these projects in more detail, I suggest leaving a
     For example, there are sinks like `sum`, `average`, and `statistics`.  There are also transformers 
     like `groupBy`.  This project would involve mining the Java 8 and other stream libraries for ideas, 
     and building a more comprehensive _pipeTools_ module (as well as coming up with a better name!)
+
+18. **Type Suggester** It would be helpful if the IDE had a control that would suggest inserting particular 
+    type annotations where identifiers are declared.  The system would do local type inference and (ideally)
+    type-check the code with the annotations before suggesting it to the programmer.  No annotation would
+    be inserted until the programmer agreed with the suggestion.  
+
+    This differs from type inference as supported in languages like Haskell and ML as there the type is
+    silently inferred and no changes to the program are made.  Here we think of this more as a programmer's
+    assistant rather than as part of the compiler (though of course it would depend on the front end of the
+    compiler for parsing and type-checking the code).
+
+    Examples:
+    ```
+    def x = "abc"   // Type suggester proposes String for the type
+    var y := colorPoint(x,y,"red")  // Type suggester proposes ColorPoint, but programmer might want Point instead.
+    method m(x) {x * x}  // Type suggester might propose annotating parameter and return type with Number
+    ```
