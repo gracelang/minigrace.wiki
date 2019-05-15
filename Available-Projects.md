@@ -130,8 +130,9 @@ If you want to discuss one of these projects in more detail, I suggest leaving a
     what needs to be done; automating the process would probably be a
     follow-on project.
 
-10. **JVM code generator.** There are two code generators for the
-    *minigrace* compiler: one generates C, and the other JavaScript. 
+10. **JVM code generator.** There is currently one generators for the
+    *minigrace* compiler: it generates JavaScript.  In the past, there 
+    have been code generators for C and LLVM. 
     For many reasons, JVM-code would be a better target: the JVM is
     universally available, support concurrent processes, and, with the
     advent of the invoke dynamic instruction, can support
@@ -163,7 +164,7 @@ If you want to discuss one of these projects in more detail, I suggest leaving a
     pool.  The goal here is to produce a better-structured compiler that
     is no slower than the current one.
 
-13. **Extended collection Libraries for Grace. ** The basic collection
+13. **Extended collection Libraries for Grace.** The basic collection
     libraries include mutable sets and dictionaries, and immutable
     sequences, but no efficient immutable **** data structures using
     trees.  We can do better, perhaps by borrowing the interfaces from
