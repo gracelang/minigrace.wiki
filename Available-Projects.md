@@ -130,7 +130,7 @@ If you want to discuss one of these projects in more detail, I suggest leaving a
     what needs to be done; automating the process would probably be a
     follow-on project.
 
-10. **JVM code generator. ** There are two code generators for the
+10. **JVM code generator.** There are two code generators for the
     *minigrace* compiler: one generates C, and the other JavaScript. 
     For many reasons, JVM-code would be a better target: the JVM is
     universally available, support concurrent processes, and, with the
