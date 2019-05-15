@@ -264,5 +264,6 @@ If you want to discuss one of these projects in more detail, I suggest leaving a
     var y := colorPoint(x,y,"red")  // Type suggester proposes ColorPoint, 
                                     // but programmer might want Point instead.
     method m(x) {x * x}  // Type suggester might propose annotating parameter 
-                         // and return type with Number, but * could be defined on other types ...
+                         // and return type with Number, but * could be defined 
+                         // on other types, so this might be rejected by programmer.
     ```
